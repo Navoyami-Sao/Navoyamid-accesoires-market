@@ -1,0 +1,174 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@import url(https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;800;900&display=swap);
+
+body {
+  font-family: 'Poppins', sans-serif;
+  padding: 20px;
+  background-color: #fff;
+}
+.container{
+    width: 1400px;
+    margin: 40px auto;
+}
+.head-wrap{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-ul{
+    display: flex;
+    gap: 40px;
+}
+.ul-li{
+    list-style: none;
+}
+.ul-li > a{
+    text-decoration: none;
+    color: rgb(66, 66, 66);
+}
+#search-inp{
+    width: 320px;
+    height: 40px;
+    border-radius: 10px;
+    padding: 10px 15px;
+    font-size: 20px;
+}
+.proCard{
+    width: 460px;
+    height: 590px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    border-radius: 20px;
+}
+.s-wrap{
+    width: 50px;
+    height: 40px;
+    text-align: center;
+    font-size: 20px;
+    padding-top: 8px;
+    color: #ffff;
+    background-color: rgb(0, 0, 73);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.wrap-search{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+#products{
+    display: grid;
+    grid-template-columns: repeat(3,auto);
+    gap: 60px;
+}
+img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border-radius: 20px;
+}
+#adder{
+    width: 80px;
+    height: 40px;
+    font-size: 30px;
+    color: #ffff;
+    background-color: rgb(0, 0, 73);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.modal-backdrop{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+}
+.modal{
+    width: 500px;
+    height: auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+}
+#form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+}
+#form>input{
+    padding: 10px 20px;
+    font-size: 20px;
+    border-radius: 20px;
+    width: 400px;
+    margin: 12px;
+    outline: none;
+    border: 1px solid black;
+}
+#form>textarea{
+    font-size: 20px;
+    border-radius: 20px;
+    padding: 10px;
+    height: 100px;
+    width: 400px;
+}
+.btn{
+    width: 400px;
+    height: 40px;   
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: larger;
+    margin-bottom: 10px;
+    background-color: rgb(0, 0, 73);
+    color: white;
+
+}
+.hide{
+    display: none;
+}
+#btn{
+    width: 400px;
+    height: 40px;   
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: larger;
+    margin-bottom: 10px;
+    background-color: rgb(0, 0, 73);
+    color: white;
+}
+.edit{
+    width: 120px;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    background-color: green;
+    color: white;
+    font-size: large;
+    cursor: pointer;
+}
+.delete{
+    width: 120px;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    background-color: red;
+    color: white;
+    font-size: large;
+    cursor: pointer;
+}
